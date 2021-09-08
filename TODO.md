@@ -5,8 +5,11 @@ TODO:
 - [ ] listbox no campo 'dirigente' de Culto
 - [ ] Incluir feature de incluir músicas em um culto
 
-2. Equipe
+2. Músicas
+- [ ] Criar link para cifras ou blob para upload de pdf
+
+3. Equipe
 - [ ] Criar CRUD para pessoas
 
-3. Escala
+4. Escala
 - [ ] Criar CRUD
