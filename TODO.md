@@ -5,5 +5,8 @@ TODO:
 - [ ] listbox no campo 'dirigente' de Culto
 - [ ] Incluir feature de incluir músicas em um culto
 
-2. Dirigentes
+2. Equipe
+- [ ] Criar CRUD para pessoas
+
+3. Escala
 - [ ] Criar CRUD
