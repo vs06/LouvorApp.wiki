@@ -2,10 +2,14 @@ TODO:
 1. Culto
 
 - [X] data picker no campo 'data' de Culto (Dica: https://pt.stackoverflow.com/questions/399390/flutter-alterar-internacionaliza%C3%A7%C3%A3o-de-nomes-de-datas)
-- [ ] listbox no campo 'dirigente' de Culto
+- [ ] listbox no campo 'pessoas' de Culto
 - [X] Incluir feature de incluir músicas em um culto
-- [ ] Tornar lista de músicas selecionadas scrollable
+- [X] Tornar lista de músicas selecionadas scrollable
 - [ ] Fechar tela SongsScreen e resolver erro do CustomDrawer
+- [ ] Criar tela com filtro de ano e mês para redirecionar para Cultos
+- [ ] Ordenar pela data mais recente
+- [ ] Funcionalidade de equipes (add pessoa/função)
+
 
 2. Músicas
 - [X] Criar link para cifras ou blob para upload de pdf
