@@ -5,7 +5,7 @@ TODO:
 - [ ] listbox no campo 'pessoas' de Culto
 - [X] Incluir feature de incluir músicas em um culto
 - [X] Tornar lista de músicas selecionadas scrollable
-- [ ] Fechar tela SongsScreen e resolver erro do CustomDrawer
+- [X] Fechar tela SongsScreen e resolver erro do CustomDrawer
 - [ ] Criar tela com filtro de ano e mês para redirecionar para Cultos
 - [ ] Ordenar pela data mais recente
 - [ ] Funcionalidade de equipes (add pessoa/função)
