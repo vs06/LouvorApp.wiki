@@ -10,9 +10,10 @@ TODO:
 - [ ] Ordenar pela data mais recente
 - [ ] Funcionalidade de equipes (add pessoa/função)
 
-
 2. Músicas
 - [X] Criar link para cifras ou blob para upload de pdf
+- [ ] Criar palavras-chave pesquisáveis
+- [ ] Fazer a pesquisa palavra-chave
 
 3. Equipe
 - [ ] Criar CRUD para pessoas
