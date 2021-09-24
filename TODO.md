@@ -20,3 +20,15 @@ TODO:
 
 4. Escala
 - [ ] Criar CRUD
+
+5. Bugs
+- [ ] Erro drawer
+- [ ] Layout Equipe na tela service
+- [ ] Tela service: colocar dirigente ao lado da data
+- [ ] Return add equipe e add songs
+- [ ] Bug da data em service
+- [ ] lixeira red to gray
+- [ ] Em songs tile tom mais a esquerda
+- [ ] Ocultar o criar conta, habilitar somente para adm
+
+
