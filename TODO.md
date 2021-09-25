@@ -30,5 +30,6 @@ TODO:
 - [X] lixeira red to gray
 - [ ] Em songs tile tom mais a esquerda
 - [ ] Ocultar o criar conta, habilitar somente para adm
+- [ ] em list-tile services: mostrar equipe e músicas daquele culto
 
 
