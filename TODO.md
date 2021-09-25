@@ -6,9 +6,9 @@ TODO:
 - [X] Incluir feature de incluir músicas em um culto
 - [X] Tornar lista de músicas selecionadas scrollable
 - [X] Fechar tela SongsScreen e resolver erro do CustomDrawer
-- [ ] Criar tela com filtro de ano e mês para redirecionar para Cultos
+- [X] Criar tela com filtro de ano e mês para redirecionar para Cultos
 - [ ] Ordenar pela data mais recente
-- [ ] Funcionalidade de equipes (add pessoa/função)
+- [X] Funcionalidade de equipes (add pessoa/função)
 
 2. Músicas
 - [X] Criar link para cifras ou blob para upload de pdf
@@ -22,12 +22,12 @@ TODO:
 - [ ] Criar CRUD
 
 5. Bugs
-- [ ] Erro drawer
+- [X] Erro drawer
 - [ ] Layout Equipe na tela service
 - [ ] Tela service: colocar dirigente ao lado da data
 - [ ] Return add equipe e add songs
 - [ ] Bug da data em service
-- [ ] lixeira red to gray
+- [X] lixeira red to gray
 - [ ] Em songs tile tom mais a esquerda
 - [ ] Ocultar o criar conta, habilitar somente para adm
 
