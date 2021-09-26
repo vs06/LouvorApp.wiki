@@ -12,16 +12,13 @@ TODO:
 
 2. Músicas
 - [X] Criar link para cifras ou blob para upload de pdf
-- [ ] Criar palavras-chave pesquisáveis
-- [ ] Fazer a pesquisa palavra-chave
+- [ ] Criar palavras-chave pesquisáveis (v2.0)
+- [ ] Fazer a pesquisa palavra-chave (v2.0)
 
 3. Equipe
 - [ ] Criar CRUD para pessoas
 
-4. Escala
-- [ ] Criar CRUD
-
-5. Bugs
+4. Bugs
 - [X] Erro drawer
 - [ ] Layout Equipe na tela service
 - [X] Tela service: colocar dirigente ao lado da data
