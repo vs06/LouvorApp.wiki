@@ -7,7 +7,7 @@ TODO:
 - [X] Tornar lista de músicas selecionadas scrollable
 - [X] Fechar tela SongsScreen e resolver erro do CustomDrawer
 - [X] Criar tela com filtro de ano e mês para redirecionar para Cultos
-- [ ] Ordenar pela data mais recente
+- [X] Ordenar pela data mais recente
 - [X] Funcionalidade de equipes (add pessoa/função)
 
 2. Músicas
@@ -24,7 +24,7 @@ TODO:
 5. Bugs
 - [X] Erro drawer
 - [ ] Layout Equipe na tela service
-- [ ] Tela service: colocar dirigente ao lado da data
+- [X] Tela service: colocar dirigente ao lado da data
 - [ ] Return add equipe e add songs
 - [ ] Bug da data em service
 - [X] lixeira red to gray
