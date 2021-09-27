@@ -28,5 +28,7 @@ TODO:
 - [X] Em songs tile tom mais a esquerda
 - [ ] Ocultar o criar conta, habilitar somente para adm
 - [X] em list-tile services: mostrar equipe e músicas daquele culto
+- [ ] add user somente admin
+- [ ] ver se quando criar user loga como user
 
 
