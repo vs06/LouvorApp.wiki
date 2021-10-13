@@ -29,6 +29,6 @@ Versão 2.0
 - [x] listbox no campo 'dirigente' de Culto
 - [x] Criar palavras-chave pesquisáveis no Repertório (v2.0)
 - [x] Fazer a pesquisa palavra-chave no Repertório (v2.0)
-- [ ] Implementar usuário alterar senha / esqueci minha senha
+- [x] Implementar usuário alterar senha / esqueci minha senha
 - [x] Implementar notificações
 - [x] Implementar módulo Ensaios
