@@ -14,7 +14,7 @@ TODO:
 
 4. Bugs
 - [X] Erro drawer
-- [ ] Layout Equipe na tela service
+- [x] Layout Equipe na tela service
 - [X] Tela service: colocar dirigente ao lado da data
 - [X] Return add equipe e add songs
 - [X] Bug da data em service
@@ -27,8 +27,8 @@ TODO:
 
 Versão 2.0
 - [ ] listbox no campo 'dirigente' de Culto
-- [ ] Criar palavras-chave pesquisáveis no Repertório (v2.0)
-- [ ] Fazer a pesquisa palavra-chave no Repertório (v2.0)
+- [x] Criar palavras-chave pesquisáveis no Repertório (v2.0)
+- [x] Fazer a pesquisa palavra-chave no Repertório (v2.0)
 - [ ] Implementar usuário alterar senha / esqueci minha senha
-- [ ] Implementar notificações
-- [ ] Implementar módulo Ensaios
+- [x] Implementar notificações
+- [x] Implementar módulo Ensaios
