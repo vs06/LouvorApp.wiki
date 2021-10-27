@@ -46,4 +46,4 @@ Versão 3.0
 
 - Bugs
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
-- [ ] Rolagem dos meses na tele de seleção do mês em Cultos/Ensaios
+- [ ] Rolagem dos meses na tela de seleção do mês em Cultos/Ensaios
