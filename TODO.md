@@ -43,3 +43,6 @@ Versão 3.0
      para envio das notificações.
      Se tela liberada, controlar o adicionar/remover usuário somente para ADM.
 - [] Adicionar campo de anotações na música, para informações gerais, se consenso
+
+- Bugs
+- [] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
