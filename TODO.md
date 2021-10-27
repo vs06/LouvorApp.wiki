@@ -34,15 +34,16 @@ Versão 2.0
 - [x] Implementar módulo Ensaios
 
 Versão 3.0
-- [] Adicionar campo Bpm na música
-- [] Exibir Bpm nas músicas, na tela de service e rehearsal.
-- [] Na tela de service, estudar a viabilidade de indicar qual vocal ira fazer a voz principal da música.
+- [ ] Adicionar campo Bpm na música
+- [ ] Exibir Bpm nas músicas, na tela de service e rehearsal.
+- [ ] Na tela de service, estudar a viabilidade de indicar qual vocal ira fazer a voz principal da música.
      Motivo: Dirigente deixar previamente alinhado com os demais vocais.
-- [] Implementar notificações automáticas
-- [] se notificações automáticas, implementado: Liberar tela de usuários para todos, criando campo de número do celular 
+- [ ] Implementar notificações automáticas
+- [ ] se notificações automáticas, implementado: Liberar tela de usuários para todos, criando campo de número do celular 
      para envio das notificações.
      Se tela liberada, controlar o adicionar/remover usuário somente para ADM.
-- [] Adicionar campo de anotações na música, para informações gerais, se consenso
+- [ ] Adicionar campo de anotações na música, para informações gerais, se consenso
 
 - Bugs
-- [] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
+- [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
+- [ ] Rolagem dos meses na tele de seleção do mês em Cultos/Ensaios
