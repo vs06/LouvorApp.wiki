@@ -43,6 +43,9 @@ Versão 3.0
      para envio das notificações.
      Se tela liberada, controlar o adicionar/remover usuário somente para ADM.
 - [ ] Adicionar campo de anotações na música, para informações gerais, se consenso
+- [ ] DropDown Volunteer selector, ordenar por nome.
+- [ ] Colocar o hint text Dirigente na tela de culto, quando diregente vazio. 
+- [ ] Gesture detector no dirigente sobre o ICON as well.
 
 - Bugs
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
