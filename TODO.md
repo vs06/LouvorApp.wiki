@@ -46,7 +46,10 @@ Versão 3.0
 - [ ] DropDown Volunteer selector, ordenar por nome.
 - [ ] Colocar o hint text Dirigente na tela de culto, quando diregente vazio. 
 - [ ] Gesture detector no dirigente sobre o ICON as well.
+- [ ] Seleção de período de cultos e ensaios passar a trazer padrão o mês corrente,"Eliminando a tela de seleção de periôdo"
+      Dar a opção de busca por período na lupa de busca da tela de culto e ensaio.
 
 - Bugs
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
-- [ ] Rolagem dos meses na tela de seleção do mês em Cultos/Ensaios
+- [ ] Rolagem dos meses na tela de seleção do mês em Cultos/Ensaios.
+- [ ] Ensaio cadastrado, não carregou ao buscar no app. Foi necessário deslogar e logar novamente para que fosse carregado
