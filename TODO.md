@@ -45,6 +45,7 @@ Versão 3.0
 - [ ] Adicionar campo de anotações na música, para informações gerais, se consenso
 - [ ] DropDown Volunteer selector, ordenar por nome.
 - [ ] Colocar o hint text Dirigente na tela de culto, quando diregente vazio. 
+- [ ] Colocar link para a tela de muisica, ao clicar na musica na tela de culto. 
 - [ ] Gesture detector no dirigente sobre o ICON as well.
 - [ ] Seleção de período de cultos e ensaios passar a trazer padrão o mês corrente,"Eliminando a tela de seleção de periôdo"
       Dar a opção de busca por período na lupa de busca da tela de culto e ensaio.
