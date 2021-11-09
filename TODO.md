@@ -51,6 +51,7 @@ Versão 3.0
       Dar a opção de busca por período na lupa de busca da tela de culto e ensaio.
 
 - Bugs
+- [ ] Adicionar tags no modo web não esta funcionando.
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
 - [ ] Rolagem dos meses na tela de seleção do mês em Cultos/Ensaios.
 - [ ] Ensaio cadastrado, não carregou ao buscar no app. Foi necessário deslogar e logar novamente para que fosse carregado
