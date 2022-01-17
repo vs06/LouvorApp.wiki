@@ -54,4 +54,6 @@ Versão 3.0
 - [ ] Adicionar tags no modo web não esta funcionando.
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
 - [ ] Rolagem dos meses na tela de seleção do mês em Cultos/Ensaios.
-- [ ] Ensaio cadastrado, não carregou ao buscar no app. Foi necessário deslogar e logar novamente para que fosse carregado
+- [ ] Ensaio cadastrado, não carregou ao buscar no app. Foi necessário deslogar e logar novamente para que fosse carregado]
+- [ ] Anos anteriores.
+- [ ] Lista de músicas no culto não fica na ordem.
