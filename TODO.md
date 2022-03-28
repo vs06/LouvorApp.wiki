@@ -52,7 +52,8 @@ Versão 3.0
 
 - Bugs
 - [ ] Repertório no modo web não esta funcionando.
+- [ ] Ao add uma música, ela fica com o campo 'ativo' null.
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
 - [ ] Ensaio cadastrado, não carregou ao buscar no app. Foi necessário deslogar e logar novamente para que fosse carregado.
-- [ ] Anos anteriores.
+- [ ] Anos anteriores (2021, etc)
 - [ ] Lista de músicas no culto não fica na ordem.
