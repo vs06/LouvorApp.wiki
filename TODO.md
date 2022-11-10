@@ -51,9 +51,14 @@ Versão 3.0
       Dar a opção de busca por período na lupa de busca da tela de culto e ensaio.
 
 - Bugs
-- [ ] Repertório no modo web não esta funcionando.
+- [X] Repertório no modo web não esta funcionando.
 - [ ] Ao add uma música, ela fica com o campo 'ativo' null.
 - [ ] Ao renomear uma música, a ordenação na list songs é impactada: Exemplo Abraça-me senha para Tudo é diferente.
 - [ ] Ensaio cadastrado, não carregou ao buscar no app. Foi necessário deslogar e logar novamente para que fosse carregado.
-- [ ] Anos anteriores (2021, etc)
-- [ ] Lista de músicas no culto não fica na ordem.
+- [X] Anos anteriores (2021, etc)
+- [X] Lista de músicas no culto não fica na ordem.
+
+Versão 2210:
+- [ ] Zoom na cifra
+- [ ] Web bugga se navegador em modo escuro
+- [ ] Salvar login no modo web (IPhone)
